@@ -1,13 +1,14 @@
-# Cultre Boat Web Developer Assignment — source packages
+# Cultre Boat Web Developer Assignment
 
-This folder contains the two assignment deliverables.
+This repository contains the complete source for both assignment projects in downloadable archives:
 
-- **cultre-boat-redesign/** — responsive static redesign of the Design and PR & influence pages, with local artwork and functional interactions.
-- **morrow-ritual-shopify/** — Dawn customization files for a distinct Shopify brand, including homepage, responsive header/footer, mobile navigation, exact-three product builder and grouped cart page.
-- **cultre-boat-redesign.zip** and **morrow-ritual-shopify.zip** — separate downloadable source archives.
-- **cultre-boat-assignment-projects.zip** — both projects in one archive.
+- **cultre-boat-redesign.zip** — responsive Design and PR & influence page redesigns, local illustrations, interactions, and deployment instructions.
+- **morrow-ritual-shopify.zip** — Morrow Ritual brand files for Dawn, including responsive homepage, header, footer, Build Your Box page, grouped cart, sample catalog, and setup guide.
+- **cultre-boat-assignment-projects.zip** — both projects together.
 
-## External setup still required
+The individual project folders are included inside each archive.
 
-The website source is ready to publish, but no GitHub repository or Vercel/Netlify deployment was created. The Shopify source is an overlay for the official Dawn theme, not a full standalone Shopify theme archive; follow the included Dawn instructions to apply it to a Dawn checkout. No Shopify store, password or preview link has been created. These steps require the owner’s hosting and Shopify accounts, store catalog, and product photos.
+## Still needed before final submission
+
+The website source is in this repository but still needs a Vercel, Netlify, or GitHub Pages deployment. The Shopify package is a customization overlay for the official Dawn theme, not a standalone Shopify theme archive; apply it to a Dawn checkout using the included guide. A Shopify development store, test products, product photography, store password, and preview link have not been created. Those steps need the owner’s hosting and Shopify accounts.
 
